@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://huangtaolive.github.io/awesome-ai-short-drama/sitemap.xml
+Sitemap: https://huangtaolive.github.io/awesome-ai-short-drama/sitemap-pages.xml
+Sitemap: https://huangtaolive.github.io/awesome-ai-short-drama/sitemap-v2.xml
